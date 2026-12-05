@@ -3,6 +3,6 @@ public class Main {
         String input = "AA111BB";
         String result = Compressor.compressText(input);
         System.out.println("Original: " + input);
-        System.out.println("Compressed: " + result);
-    }
+        System.out.println("Compress ed: " + result);
+    }   
 }

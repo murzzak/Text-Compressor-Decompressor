@@ -9,6 +9,9 @@ public class Compressor {
                 count++;
                 i++;
             }
+            if (Character.isDigit(letter) || letter == '\\') {
+            } else {
+            }
             result.append(count).append(letter);;
         }
         return result.toString();
