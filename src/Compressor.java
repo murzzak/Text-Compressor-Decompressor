@@ -10,9 +10,13 @@ public class Compressor {
                 i++;
             }
             if (Character.isDigit(letter) || letter == '\\') {
+                result.append(count);
+                result.append('\\');
+                result.append(letter);
             } else {
+                result.append(count);
+                result.append(letter);
             }
-            result.append(count).append(letter);;
         }
         return result.toString();
     }
