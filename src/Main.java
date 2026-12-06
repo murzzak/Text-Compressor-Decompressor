@@ -26,6 +26,7 @@ public class Main {
         System.out.println("Choose mode:");
         System.out.println("A - Compress");
         System.out.println("B - Decompress");
+        System.out.println("C - Run tests");
     }
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);
@@ -36,7 +37,10 @@ public class Main {
                 runCompressionMode();
             } else if (mode.equalsIgnoreCase("B")) {
             runDecompressionMode();
-            } else {
+            } else if (mode.equalsIgnoreCase("C")) {
+                TestRunner.runAllTests();
+            }
+            else {
                 handleInvalidMode();
             }
         } catch (IOException e) {

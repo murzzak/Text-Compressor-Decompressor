@@ -1,6 +1,0 @@
-=== COMPRESSION REPORT ===
-Input Size: 4 chars
-Output Size: 2 chars
-Space Saved: 2 chars
-Percentage Saved: 50,00%
-Status: SUCCESS
