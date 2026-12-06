@@ -15,14 +15,11 @@ public class Decompressor {
                 throw new IllegalArgumentException("Missing character after count");
             }
             char letter;
-
             if (input.charAt(i) == '\\') {
                 i++;
-
                 if (i >= input.length()) {
                     throw new IllegalArgumentException("Incomplete escape sequence");
                 }
-
                 letter = input.charAt(i);
                 i++;
             } else {
